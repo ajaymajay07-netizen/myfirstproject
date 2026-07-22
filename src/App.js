@@ -146,6 +146,8 @@ function App() {
               <button type="submit" className="login-button">
                 Sign In
               </button>
+              <br/>
+              <br/> 
             </form>
             
             <div className="credentials-info">
